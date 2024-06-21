@@ -11,3 +11,5 @@ Engage with detailed user stories that vividly outline each feature's developmen
 
 ## 🔗 [API Docs](https://github.com/DevStudenko/EpicBuy/wiki/API-Docs)
 Navigate through our carefully crafted API routes, providing JSON data to ensure smooth and efficient communication between the frontend and backend
+
+[ Wireframe ](https://github.com/DevStudenko/EpicBuy/wiki/Wireframe)
