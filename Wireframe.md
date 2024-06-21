@@ -1,0 +1,5 @@
+![homepage](./images/wireframe/homepage.png)
+![products](./images/wireframe/products.png)
+![purchases](./images/wireframe/purchases.png)
+![details](./images/wireframe/details.png)
+![favorites](./images/wireframe/details.png)
