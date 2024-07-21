@@ -1,39 +1,51 @@
 # User Stories
 
+## Create a User
+
+  * Unregistered users can create new accounts by clicking the Sign Up button.
+    * A username, email, and secure password are required for all user accounts.
+    * Successfully creating a user account will redirect to the homepage.
+
+## Log In
+
+  * If there is no currently signed-in user account, the Log In page will be displayed.
+    * To log in, users must enter either their username or email along with the password for their account.
+    * Successfully signing in will redirect to the homepage.
+                 
 ## Products
-- Users should be able to view all products available in the store.
-- Users should be able to click on a product to view details, including name, description, price, average rating, and images.
-- Users should be able to click an "Add to Cart" button on products they want to buy.
-- Users should be able to create a new product with a name, description, price, and preview image.
-- Users should be able to update their product details including name, description, price, and preview image.
-- Users should be able to delete their product.
-
-## Product Details
-- Users should be able to view all images for a specific product.
-- Users should be able to view detailed information about the product including the title, description, and price.
-- Users should be able to see the "Add to Cart" button on the product details page.
-- Users should be able to see reviews for the product including its ratings.
-- Users should be able to see the reviewer’s name.
-- Users should be able to see the date the review was posted.
-
+  * A signed-in user should be able to view product details.
+  * A signed-in user should be able to add products to their cart.
+  * An admin user should be able to create new products.
+    * Successfully creating a product will add it to the product listings.
+  * An admin user should be able to update existing products.
+    * Successfully updating a product will reflect changes in the product listings.
+  * An admin user should be able to delete products.
+    * Successfully deleting a product will remove it from the product listings.
+  * An admin user should be able to restock products.
+  * Successfully restocking a product will update the quantity available.
 
 ## Reviews
-- Users should be able to view all reviews on a product.
-- Users should be able to create a review for a product with a rating and comment.
-- Users should be able to update their review for a product.
-- Users should be able to delete their review from a product.
+  * A signed-in user should be able to review products they have purchased.
+    * Successfully creating a review will display it on the product's page.
+  * A signed-in user should be able to update their reviews.
+    * Successfully updating a review will reflect changes on the product's page.
+  * A signed-in user should be able to delete their reviews.
+    * Successfully deleting a review will remove it from the product's page.
 
 ## Shopping Cart
-- Users should be able to view all products added to their cart.
-- Users should be able to add products to their shopping cart.
-- Users should be able to remove products from their shopping cart.
-- Users should be able to perform a transaction to complete their purchase.
+  * A signed-in user should be able to view products in their shopping cart.
+  * A signed-in user should be able to update individual cart item quantities.
+    * Successfully updating an item quantity will reflect changes in the cart.
+  * A signed-in user should be able to remove items from the cart.
+    * Successfully removing an item will update the cart accordingly.
 
-## Favorites
-- Users should be able to view all of their favorite products.
-- Users should be able to add products to their favorites.
-- Users should be able to remove products from their favorites.
+## Wishlist
+  * A signed-in user should be able to view products on their wishlist inside their profile.
+  * A signed-in user should be able to add products to their wishlist.
+    * Successfully adding a product will display it in the wishlist.
+  * A signed-in user should be able to remove products from their wishlist.
+    * Successfully removing a product will update the wish list accordingly.
 
-## Purchases
-- Users should be able to view their past purchases.
-- Users should be able to leave a review on products they have purchased.
+## Checkout
+  * A signed-in user should be able to checkout and complete purchases using Stripe.
+  * Successfully completing a purchase will process the payment and confirm the order.
