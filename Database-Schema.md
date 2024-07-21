@@ -1,1 +1,1 @@
-![DB_SCHEMA](https://github.com/DevStudenko/EpicBuy/blob/main/images/DB_SCHEMA.png)
+![DB_SCHEMA](https://github.com/DevStudenko/EpicBuy/blob/main/assets/images/DB_SCHEMA.png)
